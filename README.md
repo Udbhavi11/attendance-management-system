@@ -119,31 +119,24 @@ Access to application operations is controlled through role-based authorization 
 The following screenshots demonstrate the application's main interfaces and role-based functionality.
 
 ### 1. Home Page
-
-![Home Page](screenshots/home-page.png)
+![Home Page](screenshots/home.png)
 
 ### 2. Administrator Dashboard
-
-![Administrator Dashboard](screenshots/admin-dashboard.png)
+![Admin Dashboard](screenshots/admin-dashboard.png)
 
 ### 3. Employee Management
-
-![Employee Management](screenshots/employee-management.png)
+![Admin Employee Management](screenshots/admin-employee-management.png)
 
 ### 4. Manager Dashboard – Anomalies
-
-![Manager Dashboard - Anomalies](screenshots/manager-anomalies.png)
+![Manager Anomalies](screenshots/manager-anomalies.png)
 
 ### 5. Employee Attendance
-
 ![Employee Attendance](screenshots/employee-attendance.png)
 
 ### 6. Shifts and Rosters
-
-![Shifts and Rosters](screenshots/shifts-and-rosters.png)
+![Auditor Shifts and Rosters](screenshots/auditor-shifts-rosters.png)
 
 ### 7. Reports and Audit History
-
 ![Reports and Audit History](screenshots/reports-audit-history.png)
 
 ---
