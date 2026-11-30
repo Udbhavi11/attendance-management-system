@@ -1,8 +1,40 @@
+
 # Workforce Attendance Management System
 
-A **mobile browser-based attendance and field workforce management system** built using Java, Spring Boot, PostgreSQL, and JavaScript.
+A mobile browser-based attendance and field workforce management system built using Java, Spring Boot, PostgreSQL, and JavaScript.
 
 The application helps organizations manage employees, track attendance, configure shifts and office locations, monitor field visits, and review attendance anomalies through a centralized platform.
+
+## 🚀 Live Demo
+
+**Live Application:** [Workforce Attendance Management System](https://attendance-management-system-5k86.onrender.com)
+
+### 🔐 Demo Admin Credentials
+
+You can log in using the following administrator credentials to explore the application.
+
+| Credential | Value |
+|---|---|
+| Role | ADMIN |
+| Username | `admin` |
+| Password | `Admin@123` |
+
+After logging in as Admin, you can:
+
+- Create Employee accounts.
+- Create Manager accounts.
+- Create Auditor accounts.
+- Manage employee and team information.
+- Configure office locations and shifts.
+- Explore the administrative features of the application.
+
+**Want to explore other roles?**
+
+Log in as Admin and create Employee, Manager, or Auditor accounts yourself. You can then log out and sign in using the newly created accounts to explore their respective dashboards and permissions.
+
+> **Demo environment notice:** This is a publicly accessible demonstration. Please use test information only. Do not enter real employee details, personal information, or confidential organizational data.
+
+---
 
 ## Project Overview
 
@@ -81,32 +113,25 @@ Access to application operations is controlled through role-based authorization.
 ## Screenshots
 
 ### 1. Home Page
-
-![Home Page](screenshots/home.png)
+Home Page
 
 ### 2. Administrator Dashboard
-
-![Administrator Dashboard](screenshots/admin-dashboard.png)
+Administrator Dashboard
 
 ### 3. Employee Management
-
-![Employee Management](screenshots/admin-employee-management.png)
+Employee Management
 
 ### 4. Manager Dashboard – Anomalies
-
-![Manager Anomalies](screenshots/manager-anomalies.png)
+Manager Anomalies
 
 ### 5. Employee Attendance
-
-![Employee Attendance](screenshots/employee-attendance.png)
+Employee Attendance
 
 ### 6. Shifts and Rosters
-
-![Shifts and Rosters](screenshots/auditor-shifts-rosters.png)
+Shifts and Rosters
 
 ### 7. Reports and Audit History
-
-![Reports and Audit History](screenshots/reports-audit-history.png)
+Reports and Audit History
 
 ## Technology Stack
 
@@ -210,7 +235,7 @@ Configure the following environment variables before starting the application:
 
 Example configuration for a local database:
 
-```text
+```properties
 DB_URL=jdbc:postgresql://localhost:5432/attendance_db
 DB_USERNAME=postgres
 DB_PASSWORD=your_database_password
@@ -232,7 +257,7 @@ Alternatively, build the application:
 mvn clean package
 ```
 
-Then run the generated JAR from the `target` directory.
+Then run the generated JAR from the target directory.
 
 ### 6. Access the Application
 
@@ -302,4 +327,4 @@ attendance-system/
 
 GitHub: [Udbhavi11](https://github.com/Udbhavi11)
 
-**Project:** Workforce Attendance Management System
+Project: Workforce Attendance Management System
