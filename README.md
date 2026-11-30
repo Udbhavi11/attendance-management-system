@@ -1,21 +1,23 @@
 
 # Workforce Attendance Management System
 
-A mobile browser-based attendance and field workforce management system built using Java, Spring Boot, PostgreSQL, and JavaScript.
+A mobile browser-based attendance and field workforce management system built using **Java, Spring Boot, PostgreSQL, and JavaScript**.
 
 The application helps organizations manage employees, track attendance, configure shifts and office locations, monitor field visits, and review attendance anomalies through a centralized platform.
 
+---
+
 ## 🚀 Live Demo
 
-**Live Application:** [Workforce Attendance Management System](https://attendance-management-system-5k86.onrender.com)
+**Live Application:** [Open Workforce Attendance Management System](https://attendance-management-system-5k86.onrender.com)
 
 ### 🔐 Demo Admin Credentials
 
-You can log in using the following administrator credentials to explore the application.
+Use the following administrator credentials to explore the application.
 
 | Credential | Value |
 |---|---|
-| Role | ADMIN |
+| Role | `ADMIN` |
 | Username | `admin` |
 | Password | `Admin@123` |
 
@@ -26,23 +28,23 @@ After logging in as Admin, you can:
 - Create Auditor accounts.
 - Manage employee and team information.
 - Configure office locations and shifts.
-- Explore the administrative features of the application.
+- Explore administrative features.
 
-**Want to explore other roles?**
+**Explore different user roles:** Create Employee, Manager, or Auditor accounts using the Admin dashboard. Log out and sign in with the newly created accounts to explore their respective dashboards and permissions.
 
-Log in as Admin and create Employee, Manager, or Auditor accounts yourself. You can then log out and sign in using the newly created accounts to explore their respective dashboards and permissions.
-
-> **Demo environment notice:** This is a publicly accessible demonstration. Please use test information only. Do not enter real employee details, personal information, or confidential organizational data.
+> **Demo environment notice:** These credentials are intended for a public demonstration only. Use test information and do not enter real employee details, personal information, or confidential organizational data. Ensure this demo account is isolated from private or production data.
 
 ---
 
-## Project Overview
+## 📌 Project Overview
 
 The Workforce Attendance Management System provides role-based functionality for administrators, managers, employees, and auditors.
 
 It supports attendance tracking, office geofencing, field visit monitoring, attendance corrections, offline attendance synchronization, and reporting through a browser-based interface.
 
-## Key Features
+---
+
+## ✨ Key Features
 
 ### 1. Employee Management
 - Create, view, and update employee records.
@@ -97,43 +99,56 @@ It supports attendance tracking, office geofencing, field visit monitoring, atte
 - GPS anomaly reports.
 - Audit record history.
 
-## User Roles
+---
 
-The application supports four roles:
+## 👥 User Roles
 
-| Role | Responsibility |
+| Role | Responsibilities |
 |---|---|
-| ADMIN | Employee, team, office, and organizational management |
-| MANAGER | Team oversight, anomaly review, and correction approvals |
-| EMPLOYEE | Attendance, breaks, and field visit operations |
-| AUDITOR | Attendance and audit record review |
+| `ADMIN` | Employee, team, office, and organizational management |
+| `MANAGER` | Team oversight, anomaly review, and correction approvals |
+| `EMPLOYEE` | Attendance, breaks, and field visit operations |
+| `AUDITOR` | Attendance and audit record review |
 
-Access to application operations is controlled through role-based authorization.
+Access to application operations is controlled through role-based authorization using Spring Security.
 
-## Screenshots
+---
+
+## 📸 Application Screenshots
+
+The following screenshots demonstrate the application's main interfaces and role-based functionality.
 
 ### 1. Home Page
-Home Page
+
+![Home Page](screenshots/home-page.png)
 
 ### 2. Administrator Dashboard
-Administrator Dashboard
+
+![Administrator Dashboard](screenshots/admin-dashboard.png)
 
 ### 3. Employee Management
-Employee Management
+
+![Employee Management](screenshots/employee-management.png)
 
 ### 4. Manager Dashboard – Anomalies
-Manager Anomalies
+
+![Manager Dashboard - Anomalies](screenshots/manager-anomalies.png)
 
 ### 5. Employee Attendance
-Employee Attendance
+
+![Employee Attendance](screenshots/employee-attendance.png)
 
 ### 6. Shifts and Rosters
-Shifts and Rosters
+
+![Shifts and Rosters](screenshots/shifts-and-rosters.png)
 
 ### 7. Reports and Audit History
-Reports and Audit History
 
-## Technology Stack
+![Reports and Audit History](screenshots/reports-audit-history.png)
+
+---
+
+## 🛠️ Technology Stack
 
 | Layer | Technologies |
 |---|---|
@@ -146,37 +161,44 @@ Reports and Audit History
 | Frontend | HTML, CSS, JavaScript |
 | Build Tool | Maven |
 | API Testing | Postman |
-| IDE | Eclipse / VS Code |
+| IDE | Eclipse, VS Code |
 
-## Application Architecture
+---
 
-The application follows a layered architecture:
+## 🏗️ Application Architecture
+
+The application follows a layered architecture to separate responsibilities and maintain modularity.
 
 ```text
-Browser-based Frontend
-        |
-        | HTTP / REST API
-        v
-Spring Boot Controllers
-        |
-        v
-Service Layer
-        |
-        v
-Repository Layer
-        |
-        v
-PostgreSQL Database
+          Browser-based Frontend
+                   |
+                   | HTTP / REST API
+                   |
+                   v
+          Spring Boot Controllers
+                   |
+                   v
+              Service Layer
+                   |
+                   v
+            Repository Layer
+                   |
+                   v
+            PostgreSQL Database
 ```
+
+### Architecture Components
 
 - **Controller Layer:** Handles HTTP requests and responses.
 - **Service Layer:** Contains business logic and validations.
 - **Repository Layer:** Handles database operations using Spring Data JPA.
 - **Database Layer:** Stores employee, attendance, shift, roster, and related records.
 
-## Database Management
+---
 
-The application uses PostgreSQL for persistent storage and Flyway for version-controlled database migrations.
+## 🗄️ Database Management
+
+The application uses **PostgreSQL** for persistent storage and **Flyway** for version-controlled database migrations.
 
 Current migration structure:
 
@@ -191,7 +213,11 @@ Flyway manages database schema migrations, while Hibernate schema validation hel
 
 Future database changes should be introduced through new versioned migration files rather than modifying migrations that have already been applied.
 
-## Getting Started
+---
+
+## ⚙️ Getting Started
+
+Follow these steps to run the application locally.
 
 ### Prerequisites
 
@@ -201,7 +227,7 @@ Install the following:
 - Maven
 - PostgreSQL
 - Git
-- IDE such as Eclipse or IntelliJ IDEA
+- An IDE such as Eclipse or IntelliJ IDEA
 
 ### 1. Clone the Repository
 
@@ -229,11 +255,11 @@ Configure the following environment variables before starting the application:
 
 | Variable | Description |
 |---|---|
-| DB_URL | PostgreSQL JDBC connection URL |
-| DB_USERNAME | PostgreSQL username |
-| DB_PASSWORD | PostgreSQL password |
+| `DB_URL` | PostgreSQL JDBC connection URL |
+| `DB_USERNAME` | PostgreSQL username |
+| `DB_PASSWORD` | PostgreSQL password |
 
-Example configuration for a local database:
+Example local database configuration:
 
 ```properties
 DB_URL=jdbc:postgresql://localhost:5432/attendance_db
@@ -257,7 +283,7 @@ Alternatively, build the application:
 mvn clean package
 ```
 
-Then run the generated JAR from the target directory.
+Then run the generated JAR from the `target` directory.
 
 ### 6. Access the Application
 
@@ -267,7 +293,9 @@ Once the application starts, open:
 http://localhost:8080
 ```
 
-## API Documentation
+---
+
+## 🔌 API Modules
 
 The backend exposes REST APIs for the application's major modules, including:
 
@@ -285,7 +313,9 @@ The backend exposes REST APIs for the application's major modules, including:
 
 Refer to the corresponding controller classes in the source code for API endpoints, request methods, parameters, and request bodies.
 
-## Project Structure
+---
+
+## 📁 Project Structure
 
 ```text
 attendance-system/
@@ -309,22 +339,38 @@ attendance-system/
 │           └── application.properties
 │
 ├── screenshots/
+│   ├── home-page.png
+│   ├── admin-dashboard.png
+│   ├── employee-management.png
+│   ├── manager-anomalies.png
+│   ├── employee-attendance.png
+│   ├── shifts-and-rosters.png
+│   └── reports-audit-history.png
+│
 ├── pom.xml
 ├── .gitignore
 └── README.md
 ```
 
-## Future Enhancements
+---
 
-- Cloud deployment.
-- Improved dashboard analytics and visualizations.
-- Additional notification capabilities.
-- Further mobile usability improvements.
+## 🚧 Future Enhancements
 
-## Author
+Potential improvements for future versions include:
+
+- **Enhanced Dashboard Analytics:** Add interactive charts and visualizations for attendance trends, employee activity, and workforce statistics.
+- **Notification System:** Introduce email or in-app notifications for attendance anomalies, correction approvals, and important updates.
+- **Mobile Usability Improvements:** Further optimize the browser-based interface for different mobile screen sizes and devices.
+- **Expanded Automated Testing:** Add integration tests for database operations, security authorization, attendance workflows, and concurrent requests.
+- **API Documentation:** Introduce Swagger/OpenAPI documentation to make REST API exploration easier.
+- **Deployment and Operational Improvements:** Improve deployment monitoring, logging, and database backup and recovery procedures.
+
+---
+
+## 👨‍💻 Author
 
 **Udbhavi N M**
 
 GitHub: [Udbhavi11](https://github.com/Udbhavi11)
 
-Project: Workforce Attendance Management System
+Project: **Workforce Attendance Management System**
